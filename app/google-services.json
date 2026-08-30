@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "649860898179",
+    "project_id": "logingabriela-3605b",
+    "storage_bucket": "logingabriela-3605b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:649860898179:android:9a06aa681af120aedfaab6",
+        "android_client_info": {
+          "package_name": "com.example.proyectopracticadesarrolloweb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGd8qXVSUdBcAi_8Wxr7xali9sHSg7Haw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
